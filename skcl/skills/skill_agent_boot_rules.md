@@ -9,7 +9,7 @@ description: >-
   角色链与能力分级编排。
   当用户说「协作规则」「启动规则」「交接协议」「handoff token」「多智能体协作」
   「boot rules」「重新配置启动规则」或在新机器首次配置智能体时使用。
-license: Internal
+license: MIT
 compatibility: 纯文本协议，无硬件与依赖要求；适用于 Kiro / Claude Code / ZCode / GLM / Hermes 及任何 LLM 智能体
 metadata:
   version: "1.1.0"

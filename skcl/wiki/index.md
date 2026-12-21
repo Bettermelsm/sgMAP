@@ -13,6 +13,7 @@
 
 - [[skill_handoff_token]] — 多智能体+人工协作的交接状态戳与解锁口令协议，解决穿插协作时找谁/防越过停止点 (多智能体, 交接, 人工介入, 协作协议, 流程治理)
 - [[skill_agent_boot_rules]] — 新机器智能体启动铁律 v1.1.0：首次问询+一键部署、交接状态戳、WAIT 守闸、四件套目录、角色链 (多智能体, 启动规则, 交接, 部署)
+- [[skill_remote_lan_scan]] — 局域网 eSCL 网络扫描：airscan 显式设备名写法、ADF 多页/平板单页、img2pdf 合并 PDF 与实测坑清单 (扫描, eSCL, airscan, scanimage, 外设)
 
 ---
 
